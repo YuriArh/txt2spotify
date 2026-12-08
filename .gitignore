@@ -1,0 +1,20 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OAuth-токен и кэш поиска (личные данные, создаются при запуске)
+.spotify_token.json
+.txt2spotify_cache.json
+
+# Списки треков и отчёты прогонов
+*.txt
+*_report.csv
+*_not_found.txt
+
+# Сам скрипт и пример формата не игнорировать
+!example.txt
